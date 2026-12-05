@@ -1,7 +1,7 @@
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
 ### DATE: 10-10-2026
-### REGISTER NUMBER: 212224230302
-### NAME : Vignesh.P
+### REGISTER NUMBER: 212223043006
+### NAME : SURJITH D
 ### AIM: 
   To Create Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform preprocessing
 ### PROCEDURE: 
